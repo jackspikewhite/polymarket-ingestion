@@ -1,0 +1,36 @@
+[ingest] Starting ingestion...
+[ingest] Failed to read last ingestion state: TypeError: fetch failed
+[ingest] Starting trades from latest (no before timestamp)
+[markets] Fetch failed offset=0, retry 1/6: fetch failed
+[markets] Fetch failed offset=0, retry 2/6: fetch failed
+[markets] Fetch failed offset=0, retry 3/6: fetch failed
+[markets] Fetch failed offset=0, retry 4/6: fetch failed
+[markets] Fetch failed offset=0, retry 5/6: fetch failed
+[markets] Fetch failed offset=0, retry 6/6: fetch failed
+[markets] API error on page offset=0: fetch failed
+[markets] Fetching closed markets...
+[markets] Fetch failed offset=0, retry 1/6: fetch failed
+[markets] Fetch failed offset=0, retry 2/6: fetch failed
+[markets] Fetch failed offset=0, retry 3/6: fetch failed
+[markets] Fetch failed offset=0, retry 4/6: fetch failed
+[markets] Fetch failed offset=0, retry 5/6: fetch failed
+[markets] Fetch failed offset=0, retry 6/6: fetch failed
+[markets] API error on page offset=0: fetch failed
+[markets] Closed markets upserted: 0
+[ingest] Markets upserted: 0
+[trades] Fetch failed latest, retry 1/6: fetch failed
+[trades] Fetch failed latest, retry 2/6: fetch failed
+[trades] Fetch failed latest, retry 3/6: fetch failed
+[trades] Fetch failed latest, retry 4/6: fetch failed
+[trades] Fetch failed latest, retry 5/6: fetch failed
+[trades] Fetch failed latest, retry 6/6: fetch failed
+[trades] API error on page latest: fetch failed
+[ingest] Trades inserted: 0, skipped: 0
+[ingest] Failed to write ingestion_log: TypeError: fetch failed
+[ingest] --- Completion Summary ---
+[ingest] Markets upserted: 0
+[ingest] Trades inserted: 0
+[ingest] Trades skipped: 0
+[ingest] Errors: 3
+[ingest] Time: 190.19s
+[ingest] Done.

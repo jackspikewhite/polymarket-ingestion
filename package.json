@@ -1,0 +1,14 @@
+{
+  "name": "polymarket-ingestion",
+  "version": "1.0.0",
+  "description": "Polymarket data ingestion to Supabase",
+  "type": "module",
+  "main": "src/ingest.js",
+  "scripts": {
+    "ingest": "node src/ingest.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "dotenv": "^16.4.7"
+  }
+}
