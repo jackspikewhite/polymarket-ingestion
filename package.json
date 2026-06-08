@@ -5,10 +5,12 @@
   "type": "module",
   "main": "src/ingest.js",
   "scripts": {
+    "start": "node src/server.js",
     "ingest": "node src/ingest.js"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.49.1",
-    "dotenv": "^16.4.7"
+    "dotenv": "^16.4.7",
+    "express": "^5.2.1"
   }
 }
